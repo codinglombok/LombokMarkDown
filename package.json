@@ -60,7 +60,7 @@
     "commonmark-spec": "0.31.2",
     "lombokfuzzer": "^0.3.0",
     "tsup": "^9.0.0",
-    "tsx": "^4.23.15",
+    "tsx": "^4.23.16",
     "typescript": "^5.9.3",
     "vitest": "^5.1.0"
   },
